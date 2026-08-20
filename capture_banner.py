@@ -2,6 +2,8 @@ from playwright.sync_api import sync_playwright
 import os
 import time
 
+import utils.transport
+import utils.session
 def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
